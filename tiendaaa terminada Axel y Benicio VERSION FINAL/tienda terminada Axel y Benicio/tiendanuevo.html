@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>musikyu</title>
+    <link rel="stylesheet" href="tienda css.css">
+</head>
+<body>
+
+<nav>
+    <button onclick="volverInicio()">Inicio</button>
+    <button onclick="irADiscos()">Discos</button>
+    <button onclick="irAStickers()">Stickers</button>
+    <button onclick="irALibros()">Libros</button>
+    <button onclick="irACarrito()">Carrito</button>
+</nav>
+
+<section class="inicio" id="inicio">
+    <h1>Tienda de música</h1>
+    <button class="bajar" onclick="scrollYDesaparecer()">⬇ haga click para continuar ⬇</button>
+</section>
+
+
+
+<section id="discos" class="discos animar">
+    <h2>Discos disponibles</h2>
+
+    <p class="descripcion-seccion">
+        Explorá nuestra colección de discos. Hacé click en cada uno para escucharlo en YouTube.
+    </p>
+
+    <div class="contenedor-discos">
+
+        <div class="disco">
+            <a href="https://www.youtube.com/watch?v=guDM_SqdbkM&list=OLAK5uy_l4inB2TgnoCOXJlZsR9Bl4RCigKUnw_FI" target="_blank">
+                <img src="discos fotos/album 1.PNG">
+            </a>
+            <p class="titulo">Disco 1</p>
+            <p class="descripcion">Persona 1 remaster 2009 full OST</p>
+            <p class="descripcion1">El mejor juego de persona (no lo jugó ni su creador)</p>
+<p id="texto" class="precio">Cd - 16.000</p>
+            
+           
+            
+            <button onclick="agregarAlCarrito('Disco 1', 16000, 'miCheckbox')">Agregar</button>
+          
+            <p class="vinilo">$10000 extra para llevarlo en vinilo</p>
+           
+<label>
+  <input type="checkbox" id="miCheckbox"  onchange="cambiarTexto()">
+  Activar
+</label>
+
+
+
+<script>
+  function cambiarTexto() {
+    const checkbox = document.getElementById("miCheckbox");
+    const texto = document.getElementById("texto");
+
+    if (checkbox.checked) {
+      texto.textContent = "Vinilo - $26.000";
+    } else {
+      texto.textContent = "Cd - 16.000";
+    }
+  }
+</script>
+
+        </div>
+
+        <div class="disco">
+            <a href="https://www.youtube.com/watch?v=h75byN3MHkI&list=RDh75byN3MHkI&start_radio=1" target="_blank">
+                <img src="discos fotos/disco 2.PNG">
+            </a>
+            <p class="titulo">Disco 2</p>
+            <p class="descripcion"></p>
+            <p class="descripcion1">Finjamos que esta es la tapa de un disco y nop de un single</p>
+           <p id="texto1" class="precio">Cd - 18.000</p>
+            
+           
+            
+          <button onclick="agregarAlCarrito('Disco 2', 18000, 'miCheckbox1')">Agregar</button>
+          
+            <p class="vinilo">$10000 extra para llevarlo en vinilo</p>
+           
+<label>
+  <input type="checkbox" id="miCheckbox1"  onchange="cambiarTexto1()">
+  Activar
+</label>
+
+<script>
+  function cambiarTexto1() {
+    const checkbox = document.getElementById("miCheckbox1");
+    const texto = document.getElementById("texto1");
+
+    if (checkbox.checked) {
+      texto.textContent = "Vinilo - $28.000";
+    } else {
+      texto.textContent = "Cd - 18.000";
+    }
+  }
+</script>
+        </div>
+
+        <div class="disco">
+            <a href="https://www.youtube.com/watch?v=dhzIMZvYgaA&list=RDdhzIMZvYgaA&start_radio=1" target="_blank">
+                <img src="discos fotos/disco 3.PNG">
+            </a>
+            <p class="titulo">Disco 3</p>
+            <p class="descripcion">Beethoven: grandes exitos de ayer y anteayer</p>
+            <p class="descripcion1">Album Recopilatorio 2026</p>
+             <p id="texto2" class="precio">Cd - 19.600</p>
+         <button onclick="agregarAlCarrito('Disco 3', 19600, 'miCheckbox2')">Agregar</button>
+
+            <p class="vinilo">$10000 extra para llevarlo en vinilo</p>
+           
+<label>
+  <input type="checkbox" id="miCheckbox2"  onchange="cambiarTexto2()">
+  Activar
+</label>
+
+<script>
+  function cambiarTexto2() {
+    const checkbox = document.getElementById("miCheckbox2");
+    const texto = document.getElementById("texto2");
+
+    if (checkbox.checked) {
+      texto.textContent = "Vinilo - $29.600";
+    } else {
+      texto.textContent = "Cd - 19.600";
+    }
+  }
+</script>
+        </div>
+
+         <div class="disco">
+            <a href="https://www.youtube.com/watch?v=of_2Bfh7ZhA&list=PLFU0oaAKwilyIkysgE3WE3zhhIso6vApD" target="_blank">
+                <img src="discos fotos/issacc disco 4.png">
+            </a>
+            <p class="titulo">Disco 4</p>
+            <p class="descripcion">The Binding of Isaac full OST</p>
+            <p class="descripcion1">Este si lo jugó alguien, y nos pidió que lo vendieramos</p>
+              <p id="texto3" class="precio">Cd - 20.000</p>
+           <button onclick="agregarAlCarrito('Disco 4', 20000, 'miCheckbox3')">Agregar</button>
+            <p class="vinilo">$10000 extra para llevarlo en vinilo</p>
+            
+    
+
+ <label>
+  <input type="checkbox" id="miCheckbox3"  onchange="cambiarTexto3()">
+  Activar
+</label>
+
+<script>
+  function cambiarTexto3() {
+    const checkbox = document.getElementById("miCheckbox3");
+    const texto = document.getElementById("texto3");
+
+    if (checkbox.checked) {
+      texto.textContent = "Vinilo - $30.000";
+    } else {
+      texto.textContent = "Cd - 20.000";
+    }
+  }
+</script>
+
+ </div>
+         <div class="disco">
+            <a href="https://www.youtube.com/watch?v=7FDRQifEMUQ&list=PL22rVxIzaJpt0-WalrZsW-cRm2hBh2Tzb" target="_blank">
+                <img src="discos fotos/disco 5.jpg">
+            </a>
+            <p class="titulo">Disco 5</p>
+            <p class="descripcion">Bocchi the Rock Mega Album </p>
+            <p class="descripcion1">Con suerte saldrá segunda temporada antes que gta VII</p>
+            <button onclick="agregarAlCarrito('Disco 5', 15000, 'miCheckbox4')">Agregar</button>
+            <p class="vinilo">$10000 extra para llevarlo en vinilo</p>
+              <p id="texto4" class="precio">Cd - 15.000</p>
+       
+
+        <label>
+  <input type="checkbox" id="miCheckbox4"  onchange="cambiarTexto4()">
+  Activar
+</label>
+
+<script>
+  function cambiarTexto4() {
+    const checkbox = document.getElementById("miCheckbox4");
+    const texto = document.getElementById("texto4");
+
+    if (checkbox.checked) {
+      texto.textContent = "Vinilo - $25.000";
+    } else {
+      texto.textContent = "Cd - 15.000";
+    }
+  }
+</script>
+
+    </div>
+</section>
+
+<script>
+function ocultarInicio() {
+    document.getElementById("inicio").classList.add("oculto");
+}
+
+function mostrarInicio() {
+    document.getElementById("inicio").classList.remove("oculto");
+}
+
+function scrollYDesaparecer() {
+    ocultarInicio();
+    document.getElementById("discos").scrollIntoView({ behavior: "smooth" });
+    activarAnimacion("discos");
+}
+
+function volverInicio() {
+    mostrarInicio();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function irADiscos() {
+    ocultarInicio();
+    document.getElementById("discos").scrollIntoView({ behavior: "smooth" });
+    activarAnimacion("discos");
+}
+
+
+function irAStickers() {
+    ocultarInicio();
+    document.getElementById("stickers").scrollIntoView({ behavior: "smooth" });
+    activarAnimacion("stickers");
+}
+
+function irALibros() {
+    ocultarInicio();
+    document.getElementById("libros").scrollIntoView({ behavior: "smooth" });
+    activarAnimacion("libros");
+}
+
+function irACarrito() {
+    ocultarInicio();
+    document.getElementById("carrito").scrollIntoView({ behavior: "smooth" });
+    activarAnimacion("carrito");
+}
+
+function agregarSticker(nombre, precio) {
+    if (!stickersSet.has(nombre)) {
+        stickersSet.add(nombre);
+        carrito.push({ nombre: nombre + " (Sticker)", precio: precio });
+        total += precio;
+        actualizarCarrito();
+    } else {
+        alert("Este sticker ya está en el carrito");
+    }
+}
+
+
+function agregarLibro(nombre, idSelect) {
+    const select = document.getElementById(idSelect);
+    const precio = parseInt(select.value);
+
+    const textoCompleto = select.options[select.selectedIndex].text;
+    const tipoTexto = textoCompleto.split(" $")[0];
+
+    carrito.push({
+        nombre: nombre + " (" + tipoTexto + ")",
+        precio: precio
+    });
+
+    total += precio;
+    actualizarCarrito();
+}
+</script>
+
+
+
+
+<section class="stickers animar" id="stickers">
+    <h2>Stickers</h2>
+    <div class="contenedor-stickers">
+        <div class="sticker" onclick="agregarSticker('Sticker 1', 1000)">
+            <img src="stikers/stiker 1.jpeg">
+             <span class="nombre-sticker">1000</span>
+            <span class="nombre-sticker">ماما ميا، يجب عليكِ شراء المزيد من الملصقات، ربما 7 - Musulmario 1200 صباحًا</span>
+        </div>
+        <div class="sticker" onclick="agregarSticker('Sticker 2', 1500)">
+            <img src="stikers/stiker 2.jpeg">
+            <span class="nombre-sticker">“Uasini -La leyenda de los videojuegos, 2025”</span>
+        </div>
+        <div class="sticker" onclick="agregarSticker('Sticker 3', 1800)">
+            <img src="stikers/stiker 3.jpg">
+            <span class="nombre-sticker">“Miau (la violencia siempre ha sido la respuesta) -Fika, 2077”</span>
+        </div>
+
+        <div class="sticker" onclick="agregarSticker('Sticker 4', 1200)">
+            <img src="stikers/stiker 4.jpg">
+            <span class="nombre-sticker">“Psyyyy -Psyduck, 2015”</span>
+        </div>
+
+        <div class="sticker" onclick="agregarSticker('Sticker 5', 1400)">
+            <img src="stikers/stiker 5.jpg">
+            <span class="nombre-sticker">“¿Has visto a este hombre en tus sueños?, porque yo sí -Anonimo, fecha desconocida”</span>
+        </div>
+    </div>
+</section>
+
+
+<section class="libros animar" id="libros">
+    <h2>Libros</h2>
+
+    <div class="contenedor-libros">
+
+        <div class="libro">
+            <img src="libros/libro 1.jpg">
+            <p class="titulo">Harry potter</p>
+            <select id="tipo-libro-1">
+                <option value="12000">Tapa blanda $12000</option>
+                <option value="21000">Tapa dura $21000</option>
+            </select>
+            <button onclick="agregarLibro('Libro 1', 'tipo-libro-1')">Agregar</button>
+        </div>
+
+        <div class="libro">
+            <img src="libros/libro 2.jpg">
+            <p class="titulo">Mas alla de las estrellas</p>
+            <select id="tipo-libro-2">
+                <option value="14000">Tapa blanda $14000</option>
+                <option value="18000">Tapa dura $18000</option>
+            </select>
+            <button onclick="agregarLibro('Libro 2', 'tipo-libro-2')">Agregar</button>
+        </div>
+
+        <div class="libro">
+            <img src="libros/libro 3.jpg">
+            <p class="titulo">El principito</p>
+            <select id="tipo-libro-3">
+                <option value="19000">Tapa blanda $19000</option>
+                <option value="25000">Tapa dura $25000</option>
+            </select>
+            <button onclick="agregarLibro('Libro 3', 'tipo-libro-3')">Agregar</button>
+        </div>
+
+        <div class="libro">
+            <img src="libros/libro 4.jpg">
+            <p class="titulo">la metamorfosis</p>
+            <select id="tipo-libro-4">
+                <option value="17000">Tapa blanda $17000</option>
+                <option value="20000">Tapa dura $20000</option>
+            </select>
+            <button onclick="agregarLibro('Libro 4', 'tipo-libro-4')">Agregar</button>
+        </div>
+
+        <div class="libro">
+            <img src="libros/libro 5.webp">
+            <p class="titulo">javier el dinosaurio</p>
+            <select id="tipo-libro-5">
+                <option value="23000">Tapa blanda $23000</option>
+                <option value="26000">Tapa dura $26000</option>
+            </select>
+            <button onclick="agregarLibro('Libro 5', 'tipo-libro-5')">Agregar</button>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="carrito animar" id="carrito">
+    <h2>Carrito</h2>
+    <ul id="lista-carrito"></ul>
+    <p>Total: $<span id="total">0</span></p>
+    <p id="descuentos"></p>
+    
+    <button onclick="pagarEfectivo()" class="botonito   ">Pagar en efectivo</button>
+    <button onclick="pagarTarjeta()"class="botonito">Pagar con tarjeta</button>
+</section>
+<script>
+let carrito = [];
+let total = 0;
+let efectivoActivo = false;
+let tarjetaActivo = false;
+let stickersSet = new Set();
+function agregarAlCarrito(nombre, precioBase, checkboxId) {
+    const checkbox = document.getElementById(checkboxId);
+
+    let precioFinal = precioBase;
+
+    if (checkbox && checkbox.checked) {
+        precioFinal += 10000;
+        nombre += " (Vinilo)";
+    } else {
+        nombre += " (CD)";
+    }
+
+    carrito.push({ nombre, precio: precioFinal });
+    total += precioFinal;
+    actualizarCarrito();
+}
+function actualizarCarrito() {
+    const lista = document.getElementById("lista-carrito");
+    const totalElemento = document.getElementById("total");
+    const descuentos = document.getElementById("descuentos");
+
+    lista.innerHTML = "";
+
+    carrito.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item.nombre + " - $" + item.precio;
+        lista.appendChild(li);
+    });
+
+    let totalFinal = total;
+    let mensaje = "";
+
+    if (total > 10000) {
+        let descuento = total * 0.05;
+        totalFinal -= descuento;
+        mensaje += "5% de descuento aplicado. ";
+    }
+
+    totalElemento.textContent = totalFinal;
+
+    if (!efectivoActivo) {
+        descuentos.textContent = mensaje;
+    }
+}
+
+function pagarEfectivo() {
+    const descuentos = document.getElementById("descuentos");
+
+    if (!efectivoActivo) {
+        let totalFinal = total;
+
+        if (total > 10000) {
+            totalFinal = total - (total * 0.05);
+        }
+
+        totalFinal -= totalFinal * 0.10;
+
+        document.getElementById("total").textContent = totalFinal;
+        descuentos.textContent = "10% adicional por pago en efectivo.";
+
+        efectivoActivo = true;
+    }
+    }
+    
+    function pagarTarjeta() {
+    const descuentos = document.getElementById("descuentos");
+
+    if (!tarjetaActivo) {
+        let totalFinal = total;
+
+        if (total > 10000) {
+            totalFinal = total - (total * 0.05);
+             descuentos.textContent = "5% de descuento por compra superior a 10000";
+        }
+
+
+        document.getElementById("total").textContent = totalFinal;
+       
+
+        tarjetaActivo = true;
+
+    }
+    
+
+    else {
+        efectivoActivo = false;
+        actualizarCarrito();
+    }
+}
+
+function activarAnimacion(id) {
+    const seccion = document.getElementById(id);
+
+    seccion.classList.remove("activo");
+    setTimeout(() => {
+        seccion.classList.add("activo");
+    }, 50);
+}
+</script>
+
+</body>
+</html>

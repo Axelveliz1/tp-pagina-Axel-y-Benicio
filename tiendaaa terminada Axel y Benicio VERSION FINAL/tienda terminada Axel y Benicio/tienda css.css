@@ -1,0 +1,377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.inicio {
+    height: 100vh;
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    transition: opacity 1s ease;
+}
+
+.inicio.oculto {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+    position: absolute;
+}
+
+.inicio h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+.bajar {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: white;
+    animation: parpadeo 1.5s infinite, flotar 2s ease-in-out infinite;
+}
+
+@keyframes parpadeo {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.introduccion {
+    padding: 50px;
+    background-color: #f4f4f4;
+    margin-top: 100vh;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    z-index: 9999;
+}
+
+nav button {
+    background: none;
+    border: 2px solid white;
+    color: white;
+    font-size: 1.2rem;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+.discos {
+    padding: 50px;
+   
+    color: white;
+    text-align: center;
+}
+
+.discos h2 {
+    margin-bottom: 30px;
+}
+
+.contenedor-discos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.disco {
+    width: 200px;
+}
+
+.disco img {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.disco img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,255,255,0.5);
+}
+
+.vinilo {
+    color: #00ffcc;
+    font-size: 0.9rem;
+}
+
+.descripcion-seccion {
+    margin-bottom: 30px;
+    color: #ccc;
+    font-size: 1rem;
+}
+
+.titulo {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.descripcion {
+ 
+     color: #00ffcc;
+    font-weight: bold;
+
+}
+
+.descripcion1 {
+  color: #ff4d6d;      
+font-weight: 400;    
+font-size: 14px;  
+text-shadow: 0 0 5px #ff4d6d    
+}
+
+.precio {
+    color: #00ffcc;
+    font-weight: bold;
+}
+
+.disco button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    background: #00ffcc;
+    border: none;
+    border-radius: 5px;
+}
+
+.carrito {
+   
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.carrito ul {
+    list-style: none;
+    margin: 15px 0;
+}
+
+.carrito li {
+    margin: 5px 0;
+}
+
+.stickers {
+  
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.contenedor-stickers {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.sticker {
+    position: relative;
+    cursor: pointer;
+}
+
+.sticker img {
+    width: 120px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.sticker img:hover {
+    transform: scale(1.1);
+}
+
+.nombre-sticker {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+   
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 0.9rem;
+    padding: 5px;
+}
+
+.sticker:hover .nombre-sticker {
+    opacity: 1;
+}
+
+.libros {
+   
+    
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.contenedor-libros {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.libro {
+    width: 200px;
+}
+
+.libro img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.libro select {
+    margin-top: 10px;
+    padding: 5px;
+}
+
+.libro button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    background: #00ffcc;
+    border: none;
+    border-radius: 5px;
+}
+
+
+.stickers {
+    margin-bottom: 100px; 
+}
+
+
+.carrito {
+    margin-top: 100px;   
+    padding-top: 50px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    
+    background: url(fondo_subfondo/mimikyu.jpg) no-repeat center center/cover;
+}
+
+
+.inicio {
+    background: url(fondo_subfondo/subfondo.jpg) no-repeat center center/cover;
+}
+
+
+
+
+.carrito {
+    background: rgba(0,0,0,0.6);
+}
+
+
+h2, p, span {
+    color: white;
+}
+
+
+.disco, .libro, .sticker {
+     background: rgba(0,0,0,0.6);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+.discos,
+.stickers,
+.libros,
+.carrito {
+   
+    position: relative;
+}
+
+
+.discos::before,
+.stickers::before,
+.libros::before,
+.carrito::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    z-index: 0;
+}
+
+
+.discos *,
+.stickers *,
+.libros *,
+.carrito * {
+    position: relative;
+    z-index: 1;
+}
+
+
+.animar {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.animar.activo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animar {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.animar.activo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.botonito {
+width: 150px ;
+height: 30px;
+    border-radius: 20px;
+    background: rgb(87, 178, 214);
+    border-color: orange;
+}
+
+.disco p,
+.libro p,
+.sticker span {
+    display: block;
+    white-space: normal;
+    word-break: break-word;
+}
